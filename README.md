@@ -104,7 +104,7 @@ In-app review prompts and user feedback integrations:
 <details>
 <summary>📦 <b>Legacy Repositories & Upstream Forks</b> (Click to expand)</summary>
 
-These are older forks, upstream, and specialized proof-of-concepts maintained for historical OutSystems MABS builds:
+These are older forks and specialized proof-of-concepts maintained for historical OutSystems MABS builds:
 
 - `dynatrace-cordova-outsystems-plugin` / `outsystems-dynatrace-cordova-plugin`
 - `outsystems-plugin-streambow`
